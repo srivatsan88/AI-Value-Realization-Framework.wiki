@@ -24,8 +24,20 @@ You can read more about the different component of above formula in part 1 of Li
 
 [Identifying and Prioritizing AI Use Cases - Background](https://www.linkedin.com/pulse/identifying-prioritizing-artificial-intelligence-use-cases-srivatsan/)
 
-This repository contains template that can help calculate ROI for individual AI use cases taking into consideration
+This repository introduces a simple and extensible method to calculate ROI on AI projects. The framework "AI Value Realization Template" is available for download and use with enterprises, consulting or startup ecosystem
+
+The template presented here can help calculate ROI for individual AI use cases taking into consideration
 
 Cost (Expense) -  Initial project cost, Lights on operations cost, Infrastructure cost, Product cost (if any), Complexity Factor against expected possible business value on implementing AI use case
 
 You can check the excel file available in this repository for detailed calculation
+
+**Who is this "AI Value Realization Framework" for?**
+
+`* CxO or AI Champion within organization who want to size the opportunity of AI use case against expected Business value`
+
+`* AI consulting and service organization that are in business of accelerating AI journey for their customer and looking at way to come up with high level pricing to size AI opportunity`
+
+`* AI product startup or boutique AI firms using this to calculate ROI over time horizon to position their product or services`
+
+In case if you have any suggestions, questions or you find a Bug in the template, Please use issues tab in this GitHub repository to raise one 

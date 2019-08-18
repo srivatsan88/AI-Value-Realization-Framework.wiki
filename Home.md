@@ -4,6 +4,20 @@
 
 This repository contains supporting artifact for my LinkedIn article on **Identifying and Prioritizing Artificial Intelligence use cases**. This LinkedIn article is 2 part series and can be read at
 
-**Part 1** - [Identifying and Prioritizing AI Use Cases](https://www.linkedin.com/pulse/identifying-prioritizing-artificial-intelligence-use-cases-srivatsan/)
+**Part 1** - [Identifying and Prioritizing AI Use Cases - Background](https://www.linkedin.com/pulse/identifying-prioritizing-artificial-intelligence-use-cases-srivatsan/)
 
 **Part 2** - 
+
+One of the top reason why Artificial Intelligence (AI) project fails or derails is enterprise failing to identify use cases that can impact organization strategic goals and deliver significant business value
+
+Business Value can be anything ranging from monetary benefits to enhancing customer experience or maintaining market leadership or even enhancing critical business moments or something that your business feels is vital
+
+Proper Identification and Selection of use cases (even initial pilots) is critical for business to continuously invest and fund AI initiatives
+
+At the same time, challenge with AI projects compared to typical software projects is uncertainty on the outcome, possible longer time to experiment than actually accounted, complexity in integration with business process, training deployment skew among others. This makes it difficult to size an AI project either for budgeting or to measure the return on investment
+
+Taking this uncertainty into consideration we introduce below method for calculating **Return on Investment (ROI)**
+
+![ROI](https://media.licdn.com/dms/image/C5612AQEEPR1IdTu_vA/article-inline_image-shrink_1500_2232/0?e=1571875200&v=beta&t=Ux0HNVzhcmnAiGhTjsUGl8B7SO1SzN7IXJtEZVkhjDg)
+
+You can read more about the different component of above formula in part 1 of LinkedIn article provided above

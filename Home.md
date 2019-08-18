@@ -4,6 +4,6 @@
 
 This repository contains supporting artifact for my LinkedIn article on **Identifying and Prioritizing Artificial Intelligence use cases**. This LinkedIn article is 2 part series and can be read at
 
-**Part 1** - [https://www.linkedin.com/pulse/identifying-prioritizing-artificial-intelligence-use-cases-srivatsan/](Identifying and Prioritizing AI Use Cases - Part 1)
+**Part 1** - [Identifying and Prioritizing AI Use Cases](https://www.linkedin.com/pulse/identifying-prioritizing-artificial-intelligence-use-cases-srivatsan/)
 
 **Part 2** - 

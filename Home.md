@@ -21,3 +21,11 @@ Taking this uncertainty into consideration we introduce below method for calcula
 ![ROI](https://media.licdn.com/dms/image/C5612AQEEPR1IdTu_vA/article-inline_image-shrink_1500_2232/0?e=1571875200&v=beta&t=Ux0HNVzhcmnAiGhTjsUGl8B7SO1SzN7IXJtEZVkhjDg)
 
 You can read more about the different component of above formula in part 1 of LinkedIn article provided above
+
+[Identifying and Prioritizing AI Use Cases - Background](https://www.linkedin.com/pulse/identifying-prioritizing-artificial-intelligence-use-cases-srivatsan/)
+
+This repository contains template that can help calculate ROI for individual AI use cases taking into consideration
+
+Cost (Expense) -  Initial project cost, Lights on operations cost, Infrastructure cost, Product cost (if any), Complexity Factor against expected possible business value on implementing AI use case
+
+You can check the excel file available in this repository for detailed calculation

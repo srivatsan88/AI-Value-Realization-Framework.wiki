@@ -1,1 +1,1 @@
-Welcome to the AI-Value-Realization-Framework wiki!
+Welcome to the AI Value Realization Framework wiki!

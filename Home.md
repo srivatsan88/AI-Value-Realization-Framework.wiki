@@ -6,7 +6,7 @@ This repository contains supporting artifact for my LinkedIn article on **Identi
 
 **Part 1** - [Identifying and Prioritizing AI Use Cases - Background](https://www.linkedin.com/pulse/identifying-prioritizing-artificial-intelligence-use-cases-srivatsan/)
 
-**Part 2** - 
+**Part 2** - [Calculating Return on Investment of AI projects](https://www.linkedin.com/pulse/prioritizing-artificial-intelligence-use-cases-roi-part-srinivasan/)
 
 One of the top reason why Artificial Intelligence (AI) project fails or derails is enterprise failing to identify use cases that can impact organization strategic goals and deliver significant business value
 
